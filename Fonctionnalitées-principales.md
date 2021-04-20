@@ -33,3 +33,5 @@ Dans notre cas nous n’allons pas traiter les points suivants:
 * Support de fonction de Progressive Web App (code bar, offline etc.)
 * Support de la synchronisation des données en cas d’édition multiple
 * Support de l’exportation de données / statistiques vers des Pdfs
+
+
