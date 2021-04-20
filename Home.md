@@ -4,7 +4,7 @@ Ce projet a été réalisé pour le cours PRO donné par l'HEIG-VD en semestre d
 
 ## Introduction générale
 
-En ces temps de covid, les restaurateurs proposant des plats à l’emporter ont moins de disponibilités et/ou d’employés pour fonctionner. Également beaucoup de choses sont encore faites à la main de manière brouillonne (gestion des commandes, des stocks etc.) ceci mène à des commandes perdues, des stocks manquants pour les commandes et des problèmes de facturation mal faite. Suite à l’expérience d’un membre de notre équipe nous avons vu un réel besoin dans la digitalisation du milieu de la restauration. Le but de ce projet serait donc de digitaliser les opérations journalières pour les restaurants. 
+En ces temps de covid, les restaurateurs proposant des plats à l’emporter ont moins de disponibilités et/ou d’employés pour fonctionner. Également beaucoup de choses sont encore faites à la main de manière brouillonne (gestion des commandes, des stocks etc.) Ceci mène à des commandes perdues, des stocks manquants pour les commandes et des problèmes de facturation mal faite. Suite à l’expérience d’un membre de notre équipe nous avons vu un réel besoin dans la digitalisation du milieu de la restauration. Le but de ce projet serait donc de digitaliser le processus des restaurants.
 
 
 ## Les auteurs membre du projet A-10 
