@@ -4,5 +4,5 @@ EkoRestaurant wiki
 ***
 
 * Home
-* Comment contribuer
+* [Comment contribuer](https://github.com/WenesLimem/PRO/wiki/Comment-contribuer-au-projet)
 * 
