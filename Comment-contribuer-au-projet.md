@@ -84,5 +84,7 @@ alors simple et rapide à utiliser
 ## Liens utiles
 
 [Installation de l'environnement](https://github.com/WenesLimem/PRO/wiki/Installation-de-l'environnement)
+
 [Lancer le projet pour la première fois](https://github.com/WenesLimem/PRO/wiki/Lancer-le-projet-pour-la-premi%C3%A8re-fois)
+
 [Guide EF Core](https://github.com/WenesLimem/PRO/wiki/Guide-EF-Core)
