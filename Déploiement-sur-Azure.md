@@ -1,5 +1,12 @@
 # Déploiement sur Azure
 
+`git clone git@github.com:WenesLimem/PRO.git`
+
+`cd PRO`
+`cp -r EkoRestaurant/ ../`
+`cd ..`
+`rm -r PRO`
+
 ## Source
 
 https://microsoft.developpez.com/tutoriel/azure/deployer-apps-blazor-webassembly/
