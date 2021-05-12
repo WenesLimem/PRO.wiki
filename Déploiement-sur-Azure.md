@@ -3,9 +3,16 @@
 `git clone git@github.com:WenesLimem/PRO.git`
 
 `cd PRO`
+
 `cp -r EkoRestaurant/ ../`
+
 `cd ..`
+
 `rm -r PRO`
+
+`cd EkoRestaurant`
+
+`cd EkoRestaurant`
 
 ## Source
 
