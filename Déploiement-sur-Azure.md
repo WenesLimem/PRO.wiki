@@ -1,18 +1,39 @@
 # Déploiement sur Azure
 
-`git clone git@github.com:WenesLimem/PRO.git`
+## Prérequis
 
-`cd PRO`
+- Un compte Azure
+- Git
 
-`cp -r EkoRestaurant/ ../`
+## 
 
-`cd ..`
+`az group create --name myResourceGroup --location "West Europe"`
 
-`rm -r PRO`
+`az sql server create --name <server-name> --resource-group myResourceGroup --location "West Europe" --admin-user <db-username> --admin-password <db-password>`
 
-`cd EkoRestaurant`
+`az sql server firewall-rule create --resource-group myResourceGroup --server <server-name> --name AllowAzureIps --start-ip-address 0.0.0.0 --end-ip-address 0.0.0.0`
 
-`cd EkoRestaurant`
+`az sql db create --resource-group myResourceGroup --server <server-name> --name coreDB --service-objective S0`
+
+`az sql db show-connection-string --client ado.net --server <server-name> --name coreDB`
+
+`az webapp deployment user set --user-name <username> --password <password>`
+
+`az appservice plan create --name myAppServicePlan --resource-group myResourceGroup --sku FREE`
+
+`# Bash
+az webapp create --resource-group myResourceGroup --plan myAppServicePlan --name <app-name> --runtime "DOTNETCORE|3.1" --deployment-local-git
+# PowerShell
+az --% webapp create --resource-group myResourceGroup --plan myAppServicePlan --name <app-name> --runtime "DOTNETCORE|3.1" --deployment-local-git`
+
+`az webapp config connection-string set --resource-group myResourceGroup --name <app-name> --settings MyDbConnection="<connection-string>" --connection-string-type SQLAzure`
+
+## push on Azure
+
+`git remote add azure <deploymentLocalGitUrl-from-create-step>`
+
+`git push azure master`
+
 
 ## Source
 
