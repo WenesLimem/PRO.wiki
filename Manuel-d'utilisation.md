@@ -7,11 +7,6 @@ Les personnes non connecté peuvent uniquement voir le menu proposé par le rest
 
 ![](https://github.com/WenesLimem/PRO/blob/main/img/Menu.png)
 
-## Vue Administrateur
-### Gestion des utilistateurs
-![](https://github.com/WenesLimem/PRO/blob/main/img/Gestion-Utilisateur.png)
-![](https://github.com/WenesLimem/PRO/blob/main/img/Ajout-Utilisateur.png)
-![](https://github.com/WenesLimem/PRO/blob/main/img/Modifier-Utilisateur.png)
 
 ## Vue employé
 ### Gestion des stocks
@@ -44,3 +39,19 @@ Les personnes non connecté peuvent uniquement voir le menu proposé par le rest
 ![](https://github.com/WenesLimem/PRO/blob/main/img/Add-Commande.png)
 
 ![](https://github.com/WenesLimem/PRO/blob/main/img/Vue-Commande.png)
+
+## Vue Administrateur
+
+L'administrateur n'as qu'un seul onglet en plus. La gestion utilisateurs
+
+### Gestion des utilisateurs
+
+Il peut voir tous les utilisateurs enregistré.
+
+![](https://github.com/WenesLimem/PRO/blob/main/img/Gestion-Utilisateur.png)
+
+Ajouter un utilisateur grâce au bouton "Ajouter un utilisateur".
+![](https://github.com/WenesLimem/PRO/blob/main/img/Ajout-Utilisateur.png)
+
+Modifier un utilisateur en cliquant sur la ligne de l'utilisateur nécessitant une modification.
+![](https://github.com/WenesLimem/PRO/blob/main/img/Modifier-Utilisateur.png)
