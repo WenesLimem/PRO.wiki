@@ -66,10 +66,20 @@ Pour voir les listes des courses, l'onglet "Liste des courses" est présent. Il 
 
 ### Gestion des commandes
 
-![](https://github.com/WenesLimem/PRO/blob/main/img/Vue-Commande.png)
-![](https://github.com/WenesLimem/PRO/blob/main/img/Add-Commande.png)
+L'onglet "Commande" permet de voir toutes les commandes en cours de traitement. 
+Il y a 3 files:
+- Commandé: Pour les commandes pas encore commencé à la cuisine.
+- En cours: Pour les commandes en cours de production à la cuisine.
+- A payer: Pour les commandes prête à être donnée au client.
+
+La flèche en haut à droit permet de faire passer d'un état à un autre. Le "voir" en orange permet d'avoir les informations de la commande.   
 
 ![](https://github.com/WenesLimem/PRO/blob/main/img/Vue-Commande.png)
+
+Pour ajouter une nouvelle commande, le bouton en haut à droit est disponible.
+
+![](https://github.com/WenesLimem/PRO/blob/main/img/Add-Commande.png)
+
 
 ## Vue Administrateur
 
