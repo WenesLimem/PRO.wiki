@@ -22,6 +22,9 @@ Dans Visual Studion (en partant du principe que c'est votre IDE*)
 
 * Blazor WebAssembly
   * Autonome : l’application est publiée dans le /bin/Release/{TARGET FRAMEWORK}/publish/wwwroot dossier. Pour déployer l’application en tant que site statique, copiez le contenu du wwwroot dossier sur l’hôte de site statique.
+
+![](https://github.com/WenesLimem/PRO/blob/main/img/static-site.png)
+
   * Hébergé : l’application cliente Blazor WebAssembly est publiée dans le /bin/Release/{TARGET FRAMEWORK}/publish/wwwroot dossier de l’application serveur, ainsi que les autres ressources Web statiques de l’application serveur. Déployez le contenu du publish dossier sur l’hôte.
 * Blazor Server: L’application est publiée dans le /bin/Release/{TARGET FRAMEWORK}/publish dossier. Déployez le contenu du publish dossier sur l’hôte.
 
