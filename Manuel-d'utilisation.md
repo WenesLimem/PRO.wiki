@@ -3,6 +3,8 @@ Une vidéo de démonstration est disponible
 [https://youtu.be/laarGdhPFMo](https://youtu.be/laarGdhPFMo)
 
 ## Vue Client
+Les personnes non connecté peuvent uniquement voir le menu proposé par le restaurant.
+
 ![](https://github.com/WenesLimem/PRO/blob/main/img/Menu.png)
 
 ## Vue Administrateur
