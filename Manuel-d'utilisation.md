@@ -51,7 +51,9 @@ Il peut voir tous les utilisateurs enregistré.
 ![](https://github.com/WenesLimem/PRO/blob/main/img/Gestion-Utilisateur.png)
 
 Ajouter un utilisateur grâce au bouton "Ajouter un utilisateur".
+
 ![](https://github.com/WenesLimem/PRO/blob/main/img/Ajout-Utilisateur.png)
 
 Modifier un utilisateur en cliquant sur la ligne de l'utilisateur nécessitant une modification.
+
 ![](https://github.com/WenesLimem/PRO/blob/main/img/Modifier-Utilisateur.png)
