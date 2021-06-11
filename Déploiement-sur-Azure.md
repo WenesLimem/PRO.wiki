@@ -5,9 +5,7 @@
 - Un compte Azure
 - Git
 
-## Déployer sur azure à partir de visual studio
-
-
+## Déployer sur azure à partir de la ligne de commande `azure cli`
 
 ```
 az group create --name myResourceGroup --location "West Europe"
