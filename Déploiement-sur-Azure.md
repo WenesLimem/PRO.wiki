@@ -25,6 +25,10 @@ Ensuite il faut faire les migrations comme expliquer dans le guide Ef-Core
 
 
 ### Application
+![](https://github.com/WenesLimem/PRO/blob/main/img/azure_guide_05.png)
+![](https://github.com/WenesLimem/PRO/blob/main/img/azure_guide_06.png)
+
+Ceci nous donne un nouveau "publish  profile" qui s'ajoute au dossier .github et ceci nous fait la pipeline de CD sur le cloud azure
 
 ## Déployer sur azure à partir de la ligne de commande `azure cli`
 
