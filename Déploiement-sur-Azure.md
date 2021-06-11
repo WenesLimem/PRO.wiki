@@ -5,6 +5,10 @@
 - Un compte Azure
 - Git
 
+## Depuis visual studio 2019
+
+![1. publish](https://github.com/WenesLimem/PRO/blob/main/img/azure_guide_00.png)
+
 ## Déployer sur azure à partir de la ligne de commande `azure cli`
 
 ```
@@ -46,7 +50,7 @@ az --% webapp create --resource-group myResourceGroup --plan myAppServicePlan --
 az webapp config connection-string set --resource-group myResourceGroup --name <app-name> --settings MyDbConnection="<connection-string>" --connection-string-type SQLAzure
 ```
 
-## push on Azure
+### push on Azure
 
 ```
 git remote add azure <deploymentLocalGitUrl-from-create-step>
