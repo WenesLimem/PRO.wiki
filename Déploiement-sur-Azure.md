@@ -15,6 +15,12 @@ Deuxième étape: créer un base de donnée dans azure
 
 ![](https://github.com/WenesLimem/PRO/blob/main/img/azure_guide_01.png)
 ![](https://github.com/WenesLimem/PRO/blob/main/img/azure_guide_02.png)
+![](https://github.com/WenesLimem/PRO/blob/main/img/azure_guide_03.png)
+
+Ceci nous donne la "connexion string" pour accéder à la database sur azure
+Maintenant on la place dans notre fichier de configuration `appsettings.json` dans le champs default connexion.
+Ensuite il faut faire les migrations comme expliquer dans le guide Ef-Core
+
 
 ## Déployer sur azure à partir de la ligne de commande `azure cli`
 
