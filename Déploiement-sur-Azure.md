@@ -9,6 +9,8 @@
 
 Première étape, utiliser la fonction `publish` de visual studio
 
+### database sql server
+
 ![1. publish](https://github.com/WenesLimem/PRO/blob/main/img/azure_guide_00.png)
 
 Deuxième étape: créer un base de donnée dans azure
@@ -21,6 +23,8 @@ Ceci nous donne la "connexion string" pour accéder à la database sur azure.
 Maintenant on la place dans notre fichier de configuration `appsettings.json` dans le champs default connexion.  
 Ensuite il faut faire les migrations comme expliquer dans le guide Ef-Core
 
+
+### Application
 
 ## Déployer sur azure à partir de la ligne de commande `azure cli`
 
