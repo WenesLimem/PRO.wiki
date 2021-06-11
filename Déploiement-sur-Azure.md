@@ -7,7 +7,14 @@
 
 ## Depuis visual studio 2019
 
+Première étape, utiliser la fonction `publish` de visual studio
+
 ![1. publish](https://github.com/WenesLimem/PRO/blob/main/img/azure_guide_00.png)
+
+Deuxième étape: créer un base de donnée dans azure
+
+![](https://github.com/WenesLimem/PRO/blob/main/img/azure_guide_01.png)
+![](https://github.com/WenesLimem/PRO/blob/main/img/azure_guide_02.png)
 
 ## Déployer sur azure à partir de la ligne de commande `azure cli`
 
