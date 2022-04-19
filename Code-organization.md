@@ -21,7 +21,7 @@
         
 
        > appsettings.json
-            Contient la connection-string de la DB.
+            Contient la connection-string de la DB. 
 
        > IdentityUtils 
             ApplicationDbInitiliser.cs : Contient le compte d'utlisateur principale, une fois l'application est lancée , on peut ajouter des utilisateurs. 
